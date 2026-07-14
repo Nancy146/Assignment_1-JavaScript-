@@ -1,0 +1,54 @@
+1. What is the difference between forEach and for...of? When would you use each? 
+=> forEach: It is an array method
+we use it when we want to perform an action on every element on the array
+
+=> for...of: it is a loop over any iterable object not just array
+we use it when we need more control over the loop or want to stop early
+
+-----------------------------------------------------------------------------------
+2. What is hoisting and what is the Temporal Dead Zone (TDZ)? Explain with examples.
+=> Hoisting is when JavaScript moves the variable to the top before the code runs
+EX:- 
+console.log(x);
+var x = 10;
+
+it seems like:
+var x
+console.log(x);
+var x = 10
+
+# this will gives undefined bec. we use var keyword
+# but if we used let or const it will gives an error
+
+=> TDZ: is the period between when let or const variable is declared and when it is initialized.
+ During this time we cannot use the variable
+
+EX:-
+console.log(x);
+let x = 10;
+
+# This will give error because x is in the Temporal Dead Zone until the let x = 10 line is reached.
+
+
+-----------------------------------------------------------------------------------
+3. What are the main differences between == and ===?
+=> (===) compares both the value and the data type (without doing type conversion)
+=> (==) compares only the values (after doing type conversion)
+
+------------------------------------------------------------------------------------
+4. Explain how try-catch works and why it is important in async operations.
+=> try-catch is used to handle errors without stopping the program
+=> In async code it helps catch errors from await so the program can continue running instead of crashing.
+
+------------------------------------------------------------------------------------
+5. What’s the difference between type conversion and coercion? Provide examples of each.
+=> Type conversion is when you manually change the type of value (by the programmer)
+EX:- let x = Number("10"); 
+# Answer 10 as a number
+
+=> Type coercion is when JavaScript automatically changes the type during an operation
+EX:- console.log("10" * 2); 
+# Answer 20
+
+
+--------------------------------------------------------------------------------------
